@@ -13,3 +13,8 @@ If you're looking to replace the look of the coins in Villager Coin, it's as sim
 Want to make a coin that will explode after a certain period of time in a player's inventory? You can make a mod for that. 
 
 [Read more about adding your own coins and features to Villager Coin with add-on mods. (WIP)](https://github.com/VillagerUnknown/VillagerCoin/wiki/Customize-Villager-Coin-with-Mods)
+
+# Official Add-on Mods
+
+- Collectable Coins - Adds a variety of collectable Copper, Iron, Gold, Emerald, and Netherite coins to Villager Coin.
+- Edible Coins - Adds Copper, Iron, Gold, Emerald, and Netherite edible coins to Villager Coin.
