@@ -1,3 +1,5 @@
+_This page is a work in progress._
+
 Villager Coin includes several features for add-on mod developers to add their own features while inheriting the existing features.
 
 ## Primary Features
