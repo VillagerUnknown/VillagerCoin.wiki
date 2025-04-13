@@ -1,0 +1,35 @@
+Villager Coin includes several features for add-on mod developers to add their own features while inheriting the existing features.
+
+## Primary Features
+
+Coins can be created by registering them through the associated feature and including your custom assets and data resources in your mod.
+
+- `CoinsFeature` - Coins with a currency value that can be converted through the crafting table.
+- `EdibleCoinsFeature` - Coins with no currency value and a food component for players to consume.
+- `CollectableCoinsFeature` - Coins with a currency value that can be converted through the crafting table and have a maximum quantity in the world.
+
+These features use the following items for you to extend or reference:
+
+- `CoinItems` - Registers the basic coins.
+- `CoinItem` - Basic coin with a coin sound, currency value, that can be converted through the crafting table, and provides a heads or tails result on use.
+- `CollectableCoinItem` - Decorative coin with a coin sound, currency value, that can be converted through the crafting table but will not show up as a crafting result, has a maximum quantity in the world, and provides a heads or tails result on use.
+- `EdibleCoinItem` - Edible coin with a coin sound, no currency value, and can be eaten on use.
+
+The coin items extend the following abstract classes for their functionality:
+
+- `AbstractCoinItem` - Adds the coin sound.
+- `AbstractCollectableCoinItem` - Adds checks for the coins creation, existence, and destruction.
+- `AbstractEdibleCoinItem` - Allows the item to be eaten.
+- `AbstractFlippableCoinItem` - Allows individual coins to be used by the player for a weighted heads or tails result.
+
+The coin items utilize the following data components for their functionality:
+
+- `CoinComponent` - Adds information for rarity, drops, and flipping.
+- `CurrencyComponent` - Adds currency information to a coin.
+- `CollectableComponent` - Adds information about how many of a coin are in circulation (existence).
+
+## Supporting Features
+
+- `CoinCraftingFeature` - Provides the functionality, and calculations, for currency conversion through the crafting table. (aka, "Currency Conversion Crafting" or "C.C.C.".)
+- `MobsDropCoinsFeature` - Registers the `ServerLivingEntityEvents.AFTER_DEATH` event for mob drop calculations.
+- `StructuresIncludeCoinsFeature` - Registers the `LootTableEvents.MODIFY` event for loot table injection.
