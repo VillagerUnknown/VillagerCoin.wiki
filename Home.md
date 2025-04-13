@@ -1,3 +1,8 @@
+# Official Add-on Mods
+
+- Collectable Coins - Adds a variety of collectable Copper, Iron, Gold, Emerald, and Netherite coins to Villager Coin.
+- Edible Coins - Adds Copper, Iron, Gold, Emerald, and Netherite edible coins to Villager Coin.
+
 # Customizing Villager Coin
 
 Villager Coin allows players, and communities, to design their own coin economy. Mod and resource pack developers can easily customize Villager Coin to make the coins look and function however they'd like. Villager Coin provides the core features while allowing users to choose and create the add-on features they want.
@@ -13,8 +18,3 @@ If you're looking to replace the look of the coins in Villager Coin, it's as sim
 Want to make a coin that will explode after a certain period of time in a player's inventory? You can make a mod for that. 
 
 [Read more about adding your own coins and features to Villager Coin with add-on mods. (WIP)](https://github.com/VillagerUnknown/VillagerCoin/wiki/Customize-Villager-Coin-with-Mods)
-
-# Official Add-on Mods
-
-- Collectable Coins - Adds a variety of collectable Copper, Iron, Gold, Emerald, and Netherite coins to Villager Coin.
-- Edible Coins - Adds Copper, Iron, Gold, Emerald, and Netherite edible coins to Villager Coin.
