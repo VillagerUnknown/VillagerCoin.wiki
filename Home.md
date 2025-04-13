@@ -4,7 +4,7 @@ Villager Coin allows players, and communities, to design their own coin economy.
 
 ## Customizing Coins
 
-If you're looking to replace the look of the coins in Villager Coin, it's as simple as a resource pack to change the textures and translations. With just those two steps you can make the coins look the way you want and call them whatever you want - even the coins added by the add-on mods! 
+If you're looking to replace the look of the coins in Villager Coin, it's as simple as a resource pack to change the textures and translations. With just those two steps you can make the coins look the way you want and call them whatever you want - even the coins added by the add-on mods registered through Villager Coin! 
 
 [Read more about changing the look and names of the coins in Villager Coin. (WIP)](https://github.com/VillagerUnknown/VillagerCoin/wiki/Customize-Villager-Coin-with-Resource-Packs)
 
