@@ -1,7 +1,9 @@
 # Official Add-on Mods
 
-- Collectable Coins - Adds a variety of collectable Copper, Iron, Gold, Emerald, and Netherite coins to Villager Coin.
-- Edible Coins - Adds Copper, Iron, Gold, Emerald, and Netherite edible coins to Villager Coin.
+- **Edible Coins** - Adds Copper, Iron, Gold, Emerald, and Netherite edible coins to Villager Coin.
+- **Collectable Coins** - Adds a variety of collectable Copper, Iron, Gold, Emerald, and Netherite coins to Villager Coin.
+- **Cursed Coins** - Adds a variety of cursed Copper, Iron, Gold, Emerald, and Netherite coins, that apply a negative status effect when in a player's inventory, to Villager Coin.
+- **Lucky Coins** - Adds a variety of cursed Copper, Iron, Gold, Emerald, and Netherite coins, that apply a positive status effect when in a player's inventory, to Villager Coin.
 
 # Customizing Villager Coin
 
