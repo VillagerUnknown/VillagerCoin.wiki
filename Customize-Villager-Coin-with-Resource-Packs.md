@@ -21,4 +21,4 @@ These are names of the core coins included by Villager Coin:
 - `emerald_villager_coin`
 - `netherite_villager_coin`
 
-To change other values, you can view the English translation file for Villager Coin at https://github.com/VillagerUnknown/VillagerCoin/blob/main/src/main/resources/assets/villagercoin/lang/en_us.json
+To change other translations, you can view the English translation file for Villager Coin at https://github.com/VillagerUnknown/VillagerCoin/blob/main/src/main/resources/assets/villagercoin/lang/en_us.json
