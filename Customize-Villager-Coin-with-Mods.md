@@ -6,9 +6,9 @@ Villager Coin includes several features for add-on mod developers to add their o
 
 Coins can be created by registering them through the associated feature and including your custom assets and data resources in your mod.
 
-- `CoinsFeature` - Coins with a currency value that can be converted through the crafting table.
-- `EdibleCoinsFeature` - Coins with no currency value and a food component for players to consume.
-- `CollectableCoinsFeature` - Coins with a currency value that can be converted through the crafting table and have a maximum quantity in the world.
+- `CoinFeature` - Coins with a currency value that can be converted through the crafting table.
+- `EdibleCoinFeature` - Coins with no currency value and a food component for players to consume.
+- `CollectableCoinFeature` - Coins with a currency value that can be converted through the crafting table and have a maximum quantity in the world.
 - `InventoryEffectCoinFeature` - Coins that apply a status effect when in a player's inventory with a currency value that can be converted through the crafting table and have a maximum quantity in the world.
 
 These features use the following items for you to extend or reference:
