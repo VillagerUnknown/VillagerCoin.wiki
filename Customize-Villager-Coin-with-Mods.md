@@ -29,12 +29,14 @@ The coin items extend the following abstract classes for their functionality:
 
 The coin items utilize the following data components for their functionality:
 
-- `CoinComponent` - Adds information for rarity, drops, and flipping.
+- `CoinComponent` - Adds information for rarity and flipping.
+- `DropComponent` - Adds information about how a coin drops from mobs.
+- `LootTableComponent` - Adds information about how a coin is included in loot tables.
 - `CurrencyComponent` - Adds currency information to a coin.
 - `CollectableComponent` - Adds information about how many of a coin are in circulation (existence).
 
 _From Minecraft:_
-- `SuspiciousStewEffectsComponent` - Provides status effect and duration information.
+- `SuspiciousStewEffectsComponent` - Provides status effect and duration information for `InventoryEffectCoinItem`.
 
 ## Supporting Features
 
