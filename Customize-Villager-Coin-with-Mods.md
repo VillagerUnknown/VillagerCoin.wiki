@@ -17,7 +17,7 @@ These features use the following items for you to extend or reference:
 - `CoinItem` - Basic coin with a coin sound, currency value, that can be converted through the crafting table, and provides a heads or tails result on use.
 - `CollectableCoinItem` - Decorative coin with a coin sound, currency value, that can be converted through the crafting table but will not show up as a crafting result, has a maximum quantity in the world, and provides a heads or tails result on use.
 - `EdibleCoinItem` - Edible coin with a coin sound, no currency value, and can be eaten on use.
-- `InventoryEffectCoinItem` - A coin that applies a status effect when in a player's inventory with a sound, currency value, that can be converted through the crafting table but will not show up as a crafting result, has a maximum quantity in the world, and provides a heads or tails result on use.
+- `InventoryEffectCoinItem` - A coin that applies a status effect when in a player's inventory, currency value, that can be converted through the crafting table but will not show up as a crafting result, has a maximum quantity in the world, and provides a heads or tails result on use.
 
 The coin items extend the following abstract classes for their functionality:
 
