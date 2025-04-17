@@ -10,8 +10,13 @@ Learn how to create resource packs at https://minecraft.wiki/w/Tutorial:Creating
 
 ## Villager Coin Resources
 
+### Textures
+
 - All Villager Coin resources can be found in the `villagerunknown-villagercoin` namespace.
-- Translations use the following naming scheme: `item.villagerunknown-villagercoin.{COIN_NAME}`
+
+### Translations
+
+- Translations for coins use the following naming scheme: `item.villagerunknown-villagercoin.{COIN_NAME}`
 
 These are names of the core coins included by Villager Coin:
 
