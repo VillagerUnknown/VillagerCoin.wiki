@@ -6,16 +6,15 @@ Villager Coin includes several features for add-on mod developers to add their o
 
 ## Primary Features
 
-Coins can be created by registering them through the associated feature and including your custom assets and data resources in your mod.
+Coins can be created by registering them through the associated feature and including your custom assets and data resources in your mod. These features also provide public variables for various values associated with them.
 
 - `CoinFeature` - Coins with a currency value that can be converted through the crafting table.
 - `EdibleCoinFeature` - Coins with no currency value and a food component for players to consume.
 - `CollectableCoinFeature` - Coins with a currency value that can be converted through the crafting table and have a maximum quantity in the world.
 - `InventoryEffectCoinFeature` - Coins that apply a status effect when in a player's inventory with a currency value that can be converted through the crafting table and have a maximum quantity in the world.
 
-These features use the following items for you to extend or reference:
+These features create the following items for you to extend or reference:
 
-- `CoinItems` - Registers the basic coins.
 - `CoinItem` - Basic coin with a coin sound, currency value, that can be converted through the crafting table, and provides a heads or tails result on use.
 - `CollectableCoinItem` - Decorative coin with a coin sound, currency value, that can be converted through the crafting table but will not show up as a crafting result, has a maximum quantity in the world, and provides a heads or tails result on use.
 - `EdibleCoinItem` - Edible coin with a coin sound, no currency value, and can be eaten on use.
@@ -29,7 +28,7 @@ The coin items extend the following abstract classes for their functionality:
 - `AbstractFlippableCoinItem` - Allows individual coins to be used by the player for a weighted heads or tails result.
 - `AbstractInventoryEffectCoinItem` - Allows coins to apply a status effect when in a player's inventory.
 
-The coin items utilize the following data components for their functionality:
+The coin items implement the following data components for their functionality:
 
 - `CoinComponent` - Adds information for rarity and flipping.
 - `DropComponent` - Adds information about how a coin drops from mobs.
@@ -42,7 +41,7 @@ _From Minecraft:_
 
 ## Supporting Features
 
-- `CoinCraftingFeature` - Provides the functionality, and calculations, for currency conversion through the crafting table. (aka, "Currency Conversion Crafting" or "C.C.C.".)
+- `CoinCraftingFeature` - Provides the functionality, and calculations, for currency conversion through the crafting table. (aka, "Currency Conversion Crafting" or "C.C.C.".) This feature also holds the registration method for adding coins as recipe results in crafting tables.
 - `MobsDropCoinsFeature` - Registers the `ServerLivingEntityEvents.AFTER_DEATH` event for mob drop calculations.
 - `StructuresIncludeCoinsFeature` - Registers the `LootTableEvents.MODIFY` event for loot table injection.
 - `MerchantCoinTradingFeature` - Provides instructions for replacing trades for Merchants, like Villagers and Wandering Traders.
@@ -56,7 +55,7 @@ You can use these primary features to create coins or use their code as a refere
 - `CollectableCoinFeature`
 - `InventoryEffectCoinFeature`
 
-These features include two types of registration methods for coins. The notable one being, "Craftable," which allow us to indicate that a coin can be accepted as a crafting ingredient and should be converted to it's value when placed in a crafting table.
+These features include two types of registration methods for coins. The notable one being, "Craftable," which allow us to indicate that a coin can be accepted as a crafting ingredient and should be converted to it's value when placed in a crafting table. _This is not the same as a crafting result._
 
 If you want your coin to be available as a crafting result, you'll need to indicate it as such with the `CoinCraftingFeature`: `CoinCraftingFeature.registerCraftingResultCoin( coinItem, value );`
 
