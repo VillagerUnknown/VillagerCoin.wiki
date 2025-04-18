@@ -74,7 +74,7 @@ In Collectable Coins, I register the Collectable Copper Cat Coin using the follo
 
 `CollectableCoinFeature.registerCraftableCollectableCoinItem( "collectable_copper_cat_coin", CollectableCoinFeature.COPPER_VALUE, CoinFeature.COPPER_RARITY, CollectableCoinFeature.COPPER_DROP_CHANCE, 1, 1, 1, CoinFeature.COPPER_FLIP_CHANCE, CollectableCoinFeature.COPPER_MAXIMUM_IN_CIRCULATION, Set.of(LootTables.VILLAGE_PLAINS_CHEST,LootTables.VILLAGE_DESERT_HOUSE_CHEST,LootTables.VILLAGE_SAVANNA_HOUSE_CHEST,LootTables.VILLAGE_SNOWY_HOUSE_CHEST,LootTables.VILLAGE_TAIGA_HOUSE_CHEST,LootTables.FISHING_TREASURE_GAMEPLAY), Set.of(EntityType.CAT) );`
 
-Here we're using the `registerCraftableCollectableCoinItem` from the `CollectableCoinFeature` to pass in the lowest drop multiplier, loot table values, a maximum number in circulation, the loot tables to be included in, and the mobs to drop from.
+Here we're using the `registerCraftableCollectableCoinItem` from the `CollectableCoinFeature` to pass in the lowest drop multiplier, loot table values, maximum number in circulation, the loot tables to be included in, and the mobs to drop from.
 
 ## Registering Inventory Effect Coins
 
