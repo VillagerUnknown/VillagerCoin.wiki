@@ -48,6 +48,6 @@ _From Minecraft:_
 - `CoinBankBlocksFeature` - Provides registration methods and supporting methods for Coin Banks.
 - `CoinStackBlocksFeature` - Provides registration methods and supporting methods for Coin Stacks.
 
-# Implementing Features
+## Implementing Features
 
 - Learn how to Create Custom Coins at https://github.com/VillagerUnknown/VillagerCoin/wiki/Creating-Custom-Coins
