@@ -11,7 +11,11 @@
 
 Villager Coin allows players, and communities, to design their own coin economy. Mod and resource pack developers can easily customize Villager Coin to make the coins look and function however they'd like. Villager Coin provides the core features while allowing users to choose and create the add-on features they want.
 
-Learn more about customizing your coin economy, like enabling Emerald and Netherite coins, at https://github.com/VillagerUnknown/VillagerCoin/wiki/Customize-Your-Coin-Economy
+## Customizing Your Coin Economy
+
+Villager Coin tries to provide a balanced economy. To be balanced, it doesn't drop Emerald or Netherite coins unless configured to do so.
+
+You can learn how to enable these higher valued coins, and other ways to customize your coin economy, at https://github.com/VillagerUnknown/VillagerCoin/wiki/Customize-Your-Coin-Economy
 
 ## Customizing Coins
 
