@@ -21,10 +21,10 @@ Villager Coin tries to provide a balanced economy. To be balanced, it doesn't dr
 
 If you're looking to replace the look of the coins in Villager Coin, it's as simple as a resource pack to change the textures and translations. With just those two steps you can make the coins look the way you want and call them whatever you want - even the coins added by the add-on mods registered through Villager Coin! 
 
-[Read more about changing the look and names of the coins in Villager Coin. (WIP)](https://github.com/VillagerUnknown/VillagerCoin/wiki/Customize-Villager-Coin-with-Resource-Packs)
+[Read more about changing the look and names of the coins in Villager Coin.](https://github.com/VillagerUnknown/VillagerCoin/wiki/Customize-Villager-Coin-with-Resource-Packs)
 
 ## Adding Custom Coins and Features
 
 Want to make a coin that will explode after a certain period of time in a player's inventory? You can make a mod for that. 
 
-[Read more about adding your own coins and features to Villager Coin with add-on mods. (WIP)](https://github.com/VillagerUnknown/VillagerCoin/wiki/Customize-Villager-Coin-with-Mods)
+[Read more about adding your own coins and features to Villager Coin with add-on mods.](https://github.com/VillagerUnknown/VillagerCoin/wiki/Customize-Villager-Coin-with-Mods)
