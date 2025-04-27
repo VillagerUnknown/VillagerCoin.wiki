@@ -6,7 +6,7 @@ By default, Villager Coin includes Copper, Iron, and Gold coins in the loot tabl
 
 _Unless configured otherwise, Emerald and Netherite coins are only available through currency conversion crafting due to their high values. This includes any Emerald or Netherite coins included by addon mods._
 
-Once configured to be included, Emerald and Netherite coins will only drop from their assigned mobs and loot tables. Add-ons can change where these coins drop but Emerald coins are typically only found in the End and Netherite coins are typically only found from Boss mobs (Ender Dragon, Wither, Warden).
+Once configured to be included, Emerald and Netherite coins will only drop from their assigned mobs and loot tables. Add-ons can change where these coins drop but Emerald coins are typically only found in End Cities and Netherite coins are typically only found from Boss mobs (Ender Dragon, Wither, Warden).
 
 ## Loot Tables
 
@@ -31,6 +31,8 @@ To include Emerald and Netherite coins in Mob Drops you will need to configure t
 ## Collectable Coins
 
 Collectable coins work differently when included in Loot Tables. They first have to pass their drop chance to be included in the loot table and then they have to pass the loot table rolls with their fixed weight. Collectable coins receive 1 roll with their minimum and maximum Loot Table Weight's set to the same value. _E.g. If you set a Loot Table Weight to 10 for a collectable coin it will have a minimum and maximum weight of 10. I recommend a value of 1 to reduce the chances._
+
+Regardless of configuration options, collectable coins won't drop after they've reached their maximum allowed number in circulation.
 
 To include collectable Emerald and Netherite coins in Mob Drops you will need to configure these options:
 
