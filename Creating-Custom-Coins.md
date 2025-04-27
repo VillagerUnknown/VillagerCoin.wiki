@@ -1,3 +1,5 @@
+_This page is a work in progress._
+
 # Creating Coins
 
 You can use these primary features to create coins or use their code as a reference to create your own methods.
