@@ -11,6 +11,8 @@
 
 Villager Coin allows players, and communities, to design their own coin economy. Mod and resource pack developers can easily customize Villager Coin to make the coins look and function however they'd like. Villager Coin provides the core features while allowing users to choose and create the add-on features they want.
 
+Learn more about customizing your coin economy, like enabling Emerald and Netherite coins, at https://github.com/VillagerUnknown/VillagerCoin/wiki/Customize-Your-Coin-Economy
+
 ## Customizing Coins
 
 If you're looking to replace the look of the coins in Villager Coin, it's as simple as a resource pack to change the textures and translations. With just those two steps you can make the coins look the way you want and call them whatever you want - even the coins added by the add-on mods registered through Villager Coin! 
