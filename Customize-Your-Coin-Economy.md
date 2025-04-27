@@ -6,10 +6,17 @@ By default, Villager Coin includes Copper, Iron, and Gold coins in the loot tabl
 
 _Unless configured otherwise, Emerald and Netherite coins are only available through currency conversion crafting due to their high values. This includes any Emerald or Netherite coins included by addon mods._
 
-To include Emerald and Netherite coins you will need to configure these options for Structures, Mob Drops, and Collectable coins:
+## Loot Tables
+
+To include Emerald and Netherite coins in Loot Tables you will need to configure these options:
 
 - emeraldLootTableWeight - Weight for Emerald coins. (Set this above 0, 1 for lowest)
 - netheriteLootTableWeight - Weight for Netherite coins. (Set this above 0, 1 for lowest)
+
+## Mob Drops
+
+To include Emerald and Netherite coins in Mob Drops you will need to configure these options:
+
 - emeraldDropMinimum - Minimum amount to drop for Emerald coins, if the chance is successful. (Set this above 0, 1 for lowest)
 - netheriteDropMinimum - Minimum amount to drop for Netherite coins, if the chance is successful. (Set this above 0, 1 for lowest)
 - emeraldDropMaximum - Maximum amount to drop for Emerald coins, if the chance is successful. (Set this above 0, 1 for lowest)
