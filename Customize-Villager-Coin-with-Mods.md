@@ -50,4 +50,4 @@ _From Minecraft:_
 
 # How To Customize with Mods
 
-- [Create Custom Coins](https://github.com/VillagerUnknown/VillagerCoin/wiki/Creating-Custom-Coins)
+- Learn how to Create Custom Coins at https://github.com/VillagerUnknown/VillagerCoin/wiki/Creating-Custom-Coins
