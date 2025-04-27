@@ -45,6 +45,8 @@ _From Minecraft:_
 - `MobsDropCoinsFeature` - Registers the `ServerLivingEntityEvents.AFTER_DEATH` event for mob drop calculations.
 - `StructuresIncludeCoinsFeature` - Registers the `LootTableEvents.MODIFY` event for loot table injection.
 - `MerchantCoinTradingFeature` - Provides instructions for replacing trades for Merchants, like Villagers and Wandering Traders.
+- `CoinBankBlocksFeature` - Provides registration methods and supporting methods for Coin Banks.
+- `CoinStackBlocksFeature` - Provides registration methods and supporting methods for Coin Stacks.
 
 # Creating Coins
 
