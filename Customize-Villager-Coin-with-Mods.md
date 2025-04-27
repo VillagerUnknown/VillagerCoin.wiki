@@ -47,3 +47,7 @@ _From Minecraft:_
 - `MerchantCoinTradingFeature` - Provides instructions for replacing trades for Merchants, like Villagers and Wandering Traders.
 - `CoinBankBlocksFeature` - Provides registration methods and supporting methods for Coin Banks.
 - `CoinStackBlocksFeature` - Provides registration methods and supporting methods for Coin Stacks.
+
+# How To Customize with Mods
+
+- [Create Custom Coins](https://github.com/VillagerUnknown/VillagerCoin/wiki/Creating-Custom-Coins)
