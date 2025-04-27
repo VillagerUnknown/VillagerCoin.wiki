@@ -1,5 +1,14 @@
 _This page is a work in progress._
 
+# Customizing Villager Coin
+
+Minecraft makes it easy for us to customize things and Villager Coin has been designed to allow players to fully customize their coin economy. Villager Coin provides the foundation for you to build upon. Call coins whatever you want, make them look however you want, and add the coins, and other features, _you want_.
+
+- **[Customizing with Resource Packs](https://github.com/VillagerUnknown/VillagerCoin/wiki/Customize-Villager-Coin-with-Resource-Packs)** allow you to customize the _look_ and _names_ of coins in addition to including the coins in _loot tables_ and _mob drops_.
+- **[Customizing with Mods](https://github.com/VillagerUnknown/VillagerCoin/wiki/Customize-Villager-Coin-with-Mods)** allow you to create new _coins_, _blocks_, and add, or change, _functionality_.
+
+Looking for add-on mods to jump-start your coin economy? Check out the Official Add-on Mods at https://github.com/VillagerUnknown/VillagerCoin/wiki#official-add-on-mods
+
 # Including Emerald and Netherite Coins in Loot Tables and Mob Drops
 
 By default, Villager Coin includes Copper, Iron, and Gold coins in the loot tables and mob drops with lower value coins being more common.
