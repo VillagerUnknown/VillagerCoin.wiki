@@ -1,9 +1,11 @@
 # Official Add-on Mods
 
-- **Edible Coins** - Adds Copper, Iron, Gold, Emerald, and Netherite edible coins to Villager Coin. ( [CurseForge](https://www.curseforge.com/minecraft/mc-mods/villagerunknown-ediblecoins) )
-- **Collectable Coins** - Adds a variety of collectable Copper, Iron, Gold, Emerald, and Netherite coins to Villager Coin. ( [CurseForge](https://www.curseforge.com/minecraft/mc-mods/villagerunknown-collectablecoins) )
-- **Cursed Coins** - Adds a variety of cursed Copper, Iron, Gold, Emerald, and Netherite coins, that apply a negative status effect when in a player's inventory, to Villager Coin. ( [CurseForge](https://www.curseforge.com/minecraft/mc-mods/villagerunknown-cursedcoins) )
-- **Lucky Coins** - Adds a variety of cursed Copper, Iron, Gold, Emerald, and Netherite coins, that apply a positive status effect when in a player's inventory, to Villager Coin. ( [CurseForge](https://www.curseforge.com/minecraft/mc-mods/villagerunknown-luckycoins) )
+- **Edible Coins** - Adds Copper, Iron, Gold, Emerald, and Netherite edible coins to Villager Coin. ( [CurseForge](https://www.curseforge.com/minecraft/mc-mods/villagerunknown-ediblecoins) | [Modrinth](https://modrinth.com/mod/villagerunknown-ediblecoins) )
+- **Collectable Coins** - Adds a variety of collectable Copper, Iron, Gold, Emerald, and Netherite coins to Villager Coin. ( [CurseForge](https://www.curseforge.com/minecraft/mc-mods/villagerunknown-collectablecoins) | [Modrinth](https://modrinth.com/mod/villagerunknown-collectablecoins) )
+- **Cursed Coins** - Adds a variety of cursed Copper, Iron, Gold, Emerald, and Netherite coins, that apply a negative status effect when in a player's inventory, to Villager Coin. ( [CurseForge](https://www.curseforge.com/minecraft/mc-mods/villagerunknown-cursedcoins) | [Modrinth](https://modrinth.com/mod/villagerunknown-cursedcoins) )
+- **Lucky Coins** - Adds a variety of cursed Copper, Iron, Gold, Emerald, and Netherite coins, that apply a positive status effect when in a player's inventory, to Villager Coin. ( [CurseForge](https://www.curseforge.com/minecraft/mc-mods/villagerunknown-luckycoins) | [Modrinth](https://modrinth.com/mod/villagerunknown-luckycoins) )
+- **Coin Banks** - Adds various Coin Banks, like Piggy Banks, to Villager Coin that hold the total value of the coins added.( [CurseForge](https://www.curseforge.com/minecraft/mc-mods/villagerunknown-coinbanks) | [Modrinth](https://modrinth.com/mod/villagerunknown-coinbanks) )
+- **Coin Stacks** - Adds various Coin Stacks to Villager Coin that allow mapmakers and custom structures to provide stacks of coins for players to collect. ( [CurseForge](https://legacy.curseforge.com/minecraft/mc-mods/villagerunknown-coinstacks) | [Modrinth](https://modrinth.com/mod/villagerunknown-coinstacks) )
 
 # Customizing Villager Coin
 
