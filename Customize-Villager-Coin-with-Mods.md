@@ -50,5 +50,6 @@ _From Minecraft:_
 
 ## Implementing Features
 
-- Learn how to Create Custom Coins at https://github.com/VillagerUnknown/VillagerCoin/wiki/Creating-Custom-Coins
-- Learn how to Create Custom Coin Banks at https://github.com/VillagerUnknown/VillagerCoin/wiki/Creating-Custom-Coin-Banks
+- Learn how to create custom **Coins** at https://github.com/VillagerUnknown/VillagerCoin/wiki/Creating-Custom-Coins
+- Learn how to create custom **Coin Banks** at https://github.com/VillagerUnknown/VillagerCoin/wiki/Creating-Custom-Coin-Banks
+- Learn how to create custom **Coin Stacks** at https://github.com/VillagerUnknown/VillagerCoin/wiki/Creating-Custom-Coin-Stacks
