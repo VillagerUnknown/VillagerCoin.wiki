@@ -24,15 +24,11 @@ These options are for Collectable coins added by addon mods.
 * goldMaximumCollectables - Maximum amount of coins to drop for collectable Gold coins.
 * emeraldMaximumCollectables - Maximum amount of coins to drop for collectable Emerald coins.
 * netheriteMaximumCollectables - Maximum amount of coins to drop for collectable Netherite coins.
-
-
 * copperCollectableValue - Value of collectable Copper coins.
 * ironCollectableValue - Value of collectable Iron coins.
 * goldCollectableValue - Value of collectable Gold coins.
 * emeraldCollectableValue - Value of collectable Emerald coins.
 * netheriteCollectableValue - Value of collectable Netherite coins.
-
-
 * copperCollectableDropChance - Drop chance of collectable Copper coins.
 * ironCollectableDropChance - Drop chance of collectable Iron coins.
 * goldCollectableDropChance - Drop chance of collectable Gold coins.
@@ -44,15 +40,11 @@ These options are for Collectable coins added by addon mods.
 These options configure loot tables in structure generation.
 
 * addCoinsToStructureLootTables - Adds Coins to Structure loot tables. (Default: true)
-
-
 * copperLootTableRolls - Rolls for Copper coins.
 * ironLootTableRolls - Rolls for Iron coins.
 * goldLootTableRolls - Rolls for Gold coins.
 * emeraldLootTableRolls - Rolls for Emerald coins.
 * netheriteLootTableRolls - Rolls for Netherite coins.
-
-
 * copperLootTableWeight - Weight for Copper coins.
 * ironLootTableWeight - Weight for Iron coins.
 * goldLootTableWeight - Weight for Gold coins.
@@ -66,29 +58,21 @@ These options configure drops from mobs.
 * addCoinsToMobDrops - Adds Villager Coins to Mob drops. (Default: true)
 * enableBreedableMobDrops - Allows coins to drop from mobs with a breeding mechanic. (Default: false)
 * lootingBonusPerLevel - Bonus chance per level of looting coins will drop from mobs. (Default: 0.1)
-
-
 * copperDropMinimum - Minimum amount to drop for Copper coins, if the chance is successful.
 * ironDropMinimum - Minimum amount to drop for Iron coins, if the chance is successful.
 * goldDropMinimum - Minimum amount to drop for Gold coins, if the chance is successful.
 * emeraldDropMinimum - Minimum amount to drop for Emerald coins, if the chance is successful.
 * netheriteDropMinimum - Minimum amount to drop for Netherite coins, if the chance is successful.
-
-
 * copperDropMaximum - Maximum amount to drop for Copper coins, if the chance is successful.
 * ironDropMaximum - Maximum amount to drop for Iron coins, if the chance is successful.
 * goldDropMaximum - Maximum amount to drop for Gold coins, if the chance is successful.
 * emeraldDropMaximum - Maximum amount to drop for Emerald coins, if the chance is successful.
 * netheriteDropMaximum - Maximum amount to drop for Netherite coins, if the chance is successful.
-
-
 * copperDropChance - Chance that Copper coins will drop on mob death or loot table generation.
 * ironDropChance - Chance that Iron coins will drop on mob death or loot table generation.
 * goldDropChance - Chance that Gold coins will drop on mob death or loot table generation.
 * emeraldDropChance - Chance that Emerald coins will drop on mob death or loot table generation.
 * netheriteDropChance - Chance that Netherite coins will drop on mob death or loot table generation.
-
-
 * copperDropMultiplier - Amount multiplier for Copper coins, if dropped.
 * ironDropMultiplier - Amount multiplier for Iron coins, if dropped.
 * goldDropMultiplier - Amount multiplier for Gold coins, if dropped.
@@ -100,8 +84,6 @@ These options configure drops from mobs.
 These options configure trade modifications for villagers, wandering traders, and other merchants.
 
 * enableTradeModifications - Modifies trades and replaces Emerald trades with Coin trades. (Default: true)
-
-
 * goldCoinSellItemDivisor - Price divisor for Gold Coin trades. (Default: 2)
 * goldCoinSellItemMaximum - Maximum amount of Gold Coins for Gold Coin trades.
 * goldForDiamond - Amount of Gold Coins to reward for a single Diamond.
