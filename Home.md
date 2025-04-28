@@ -10,7 +10,7 @@ I hope this Wiki helps you create the coin economy you want.
 
 Villager Coin allows players, and communities, to design their own coin economy. Mod and resource pack developers can easily customize Villager Coin to make the coins look and function however they'd like. Villager Coin provides the core features while allowing users to choose and create the add-on features they want.
 
-Be sure to check out our list of [Villager Coin Add-ons](https://github.com/VillagerUnknown/VillagerCoin/wiki/Official-Villager-Coin-Add-ons)
+Be sure to check out our list of [Villager Coin Add-ons](https://github.com/VillagerUnknown/VillagerCoin/wiki/Official-Villager-Coin-Add%E2%80%90ons)
 
 ### Customizing Your Coin Economy
 
