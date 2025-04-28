@@ -1,5 +1,3 @@
-_This page is a work in progress._
-
 # Creating Coin Banks
 
 You can use the `CoinBankBlocksFeature` to create Coin Banks or use as a reference to create your own methods.
