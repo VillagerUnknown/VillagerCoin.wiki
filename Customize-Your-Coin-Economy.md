@@ -1,5 +1,3 @@
-_This page is a work in progress._
-
 # Customizing Villager Coin
 
 Minecraft makes it easy for us to customize things and Villager Coin has been designed to allow players to fully customize their coin economy. Villager Coin provides the foundation for you to build upon. Call coins whatever you want, make them look however you want, and add the coins, and other features, _you want_.
