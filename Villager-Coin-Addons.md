@@ -1,3 +1,5 @@
+Add-ons allow you to easily customize your coin economy.
+
 _[Create a Github issue to list your add-on on this page.](https://github.com/VillagerUnknown/VillagerCoin/issues/new/choose)_
 
 # Official Add-ons
