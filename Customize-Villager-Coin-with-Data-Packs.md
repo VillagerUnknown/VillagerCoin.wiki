@@ -1,5 +1,3 @@
-_This page is a work in progress._
-
 # Data Packs
 
 With a data pack you can:
