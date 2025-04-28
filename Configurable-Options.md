@@ -1,3 +1,5 @@
+_These options can be found in your Minecraft's `config/villagerunknown-villagercoin.json`._
+
 # Options
 
 ## Coins
