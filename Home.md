@@ -8,6 +8,8 @@ I hope this Wiki helps you create the coin economy you want.
 
 ## Official Add-on Mods
 
+Be sure to check out these official add-on mods to get the full "Villager Coin experience."
+
 ### Blocks
 
 - **Coin Banks** ( [CurseForge](https://www.curseforge.com/minecraft/mc-mods/villagerunknown-coinbanks) | [Modrinth](https://modrinth.com/mod/villagerunknown-coinbanks) ) - Adds various Coin Banks, like Piggy Banks, to Villager Coin that hold the total value of the coins added.
