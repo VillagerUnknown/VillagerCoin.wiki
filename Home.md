@@ -1,10 +1,12 @@
 # Villager Coin
 
-Welcome to the official Villager Coin Wiki. This wiki is an extension of the [README](https://github.com/VillagerUnknown/VillagerCoin/blob/main/README.md); Read that first. _This wiki is a work in progress._
+Welcome to the official Villager Coin Wiki. _This wiki is a work in progress._
 
 Villager Coin is a coin currency library that aims to provide the foundation for you to create your own coin economy through resource packs and add-on mods. On the surface Villager Coin provides 5 core currency coins, the ability to convert between them through the crafting table, and the ability to smelt down coins for resources. Beneath the hood Villager Coin also provides features for mod developers to add their own Coins, Coin Banks, and Coin Stacks.
 
 I hope this Wiki helps you create the coin economy you want.
+
+[Check out the README for general information about Villager Coin.](https://github.com/VillagerUnknown/VillagerCoin/blob/main/README.md)
 
 ## Customizing Villager Coin
 
