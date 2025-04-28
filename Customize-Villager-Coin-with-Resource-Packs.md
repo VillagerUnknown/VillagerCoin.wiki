@@ -1,5 +1,3 @@
-_This page is a work in progress._
-
 # Resource Packs
 
 With a resource pack you can:
