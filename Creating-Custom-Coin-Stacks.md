@@ -1,5 +1,3 @@
-_This page is a work in progress._
-
 # Creating Coin Stacks
 
 You can use the `CoinStackBlocksFeature` to create Coin Banks or use as a reference to create your own methods.
