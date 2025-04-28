@@ -14,6 +14,10 @@ _[Create a Github issue to list your add-on on this page.](https://github.com/Vi
 - **Cursed Coins** ( [CurseForge](https://www.curseforge.com/minecraft/mc-mods/villagerunknown-cursedcoins) | [Modrinth](https://modrinth.com/mod/villagerunknown-cursedcoins) ) - Adds a variety of cursed Copper, Iron, Gold, Emerald, and Netherite coins, that apply a negative status effect when in a player's inventory, to Villager Coin.
 - **Lucky Coins** ( [CurseForge](https://www.curseforge.com/minecraft/mc-mods/villagerunknown-luckycoins) | [Modrinth](https://modrinth.com/mod/villagerunknown-luckycoins) ) - Adds a variety of cursed Copper, Iron, Gold, Emerald, and Netherite coins, that apply a positive status effect when in a player's inventory, to Villager Coin.
 
+## Data Packs
+
+- (_Coming Soon_) **Villager Coins for Graveyards & Ghosts** - Adds Villager Coins to the loot tables for VillagerUnknown's Graveyards & Ghosts mod.
+
 # Unofficial Add-ons
 
 ## Data Packs
