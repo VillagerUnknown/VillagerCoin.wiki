@@ -8,7 +8,7 @@ I hope this Wiki helps you create the coin economy you want.
 
 ## Official Add-on Mods
 
-Be sure to check out these official add-on mods to get the full "Villager Coin experience."
+Be sure to check out these official add-on mods for ideas on how to customize your coin economy.
 
 ### Blocks
 
