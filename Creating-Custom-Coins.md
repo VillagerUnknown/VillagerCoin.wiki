@@ -44,3 +44,5 @@ In Edible Coins, I register the Edible Copper Villager Coin using the following 
 `EdibleCoinFeature.registerEdibleCoinItem( "edible_copper_" + CoinFeature.COIN_STRING, EdibleCoinFeature.COPPER_FOOD, CoinFeature.COPPER_RARITY, 0, EdibleCoinFeature.COPPER_DROP_MAXIMUM, EdibleCoinFeature.IRON_DROP_CHANCE, 1, 1, 1, StructuresIncludeCoinsFeature.COPPER_LOOT_TABLES, MobsDropCoinsFeature.COPPER_MOB_DROPS );`
 
 The `registerEdibleCoinItem` method in `EdibleCoinFeature` is one of the simpler registration methods. An additional parameter after the `mobDrops` parameter allows you to provide a `List` of `StewEffect` objects. In addition to that, I don't register Edible Coins using a `Craftable` method so they won't do anything when placed in the crafting table and I set their currency value to 0.
+
+For more information on creating Items visit https://docs.fabricmc.net/develop/items/first-item
