@@ -16,7 +16,7 @@ _[Create a Github issue to list your add-on on this page.](https://github.com/Vi
 
 ## Data Packs
 
-- (_Coming Soon_) **Villager Coins for Graveyards & Ghosts** - Adds Villager Coins to the loot tables for VillagerUnknown's Graveyards & Ghosts mod.
+- (_Submitted for Approval_) **Villager Coins for Graveyards & Ghosts** ( [CurseForge](https://legacy.curseforge.com/minecraft/data-packs/villagerunknown-villagercoin-loot-graveyardsandghosts) | [Modrinth](https://modrinth.com/datapack/villagerunknown-villagercoin-loot-graveyardsandghosts) ) - Adds Villager Coins to the loot tables for VillagerUnknown's Graveyards & Ghosts mod.
 
 # Unofficial Add-ons
 
