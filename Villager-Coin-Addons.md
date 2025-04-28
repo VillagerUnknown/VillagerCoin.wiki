@@ -14,6 +14,8 @@ Be sure to check out these official add-ons to customize your coin economy.
 - **Cursed Coins** ( [CurseForge](https://www.curseforge.com/minecraft/mc-mods/villagerunknown-cursedcoins) | [Modrinth](https://modrinth.com/mod/villagerunknown-cursedcoins) ) - Adds a variety of cursed Copper, Iron, Gold, Emerald, and Netherite coins, that apply a negative status effect when in a player's inventory, to Villager Coin.
 - **Lucky Coins** ( [CurseForge](https://www.curseforge.com/minecraft/mc-mods/villagerunknown-luckycoins) | [Modrinth](https://modrinth.com/mod/villagerunknown-luckycoins) ) - Adds a variety of cursed Copper, Iron, Gold, Emerald, and Netherite coins, that apply a positive status effect when in a player's inventory, to Villager Coin.
 
+# Unofficial Add-ons
+
 ## Data Packs
 
 - (_Submitted for Approval_) **Force Gear From Villagers** ( [CurseForge](https://curseforge.com/minecraft/data-packs/villagerunknown-force-gear-from-villagers-data-pack) | [Modrinth](https://modrinth.com/datapack/villagerunknown-force-gear-from-villagers-data-pack) ) - Forces players to purchase gear from Villagers by removing recipes for leather, stone, iron, gold, and diamond armors, weapons, and tools. _This data pack has been developed for Villager Coin but does not depend on Villager Coin._
