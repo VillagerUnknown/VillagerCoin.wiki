@@ -1,4 +1,4 @@
-_These options can be found in your Minecraft's `config/villagerunknown-villagercoin.json`._
+_These options can be found in your Minecraft's `config/villagerunknown-villagercoin.json` file._
 
 # Options
 
