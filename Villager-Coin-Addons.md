@@ -16,4 +16,4 @@ Be sure to check out these official add-ons to customize your coin economy.
 
 # Recommended Data Packs
 
-- **Force Gear From Villagers** ( [CurseForge](https://curseforge.com/minecraft/data-packs/villagerunknown-force-gear-from-villagers-data-pack) | [Modrinth](https://modrinth.com/datapack/villagerunknown-force-gear-from-villagers-data-pack) ) - Forces players to purchase gear from Villagers by removing recipes for leather, stone, iron, gold, and diamond armors, weapons, and tools.
+- (Submitted for Approval_) **Force Gear From Villagers** ( [CurseForge](https://curseforge.com/minecraft/data-packs/villagerunknown-force-gear-from-villagers-data-pack) | [Modrinth](https://modrinth.com/datapack/villagerunknown-force-gear-from-villagers-data-pack) ) - Forces players to purchase gear from Villagers by removing recipes for leather, stone, iron, gold, and diamond armors, weapons, and tools.
