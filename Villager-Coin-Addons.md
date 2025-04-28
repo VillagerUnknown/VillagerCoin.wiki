@@ -1,7 +1,5 @@
 # Official Add-ons
 
-Be sure to check out these official add-ons to customize your coin economy.
-
 ## Blocks
 
 - **Coin Banks** ( [CurseForge](https://www.curseforge.com/minecraft/mc-mods/villagerunknown-coinbanks) | [Modrinth](https://modrinth.com/mod/villagerunknown-coinbanks) ) - Adds various Coin Banks, like Piggy Banks, to Villager Coin that hold the total value of the coins added.
