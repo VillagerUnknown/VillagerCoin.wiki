@@ -14,3 +14,5 @@ Due to the Block Entity, you will need to extend the abstract classes provided t
 - `AbstractCurrencyValueBlockEntity` for the Block Entity.
 
 To wrap it all up you'll need to add the block to the `coin_stack` block tag.
+
+For information on how to create blocks visit https://docs.fabricmc.net/develop/blocks/first-block
