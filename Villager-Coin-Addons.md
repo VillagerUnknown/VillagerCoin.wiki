@@ -18,4 +18,4 @@ _[Create a Github issue to list your add-on on this page.](https://github.com/Vi
 
 ## Data Packs
 
-- (_Submitted for Approval_) **Force Gear From Villagers** ( [CurseForge](https://www.curseforge.com/minecraft/data-packs/villagerunknown-force-gear-from-villagers) | [Modrinth](https://modrinth.com/datapack/villagerunknown-force-gear-from-villagers) ) - Forces players to purchase gear from Villagers by removing recipes for leather, stone, iron, gold, and diamond armors, weapons, and tools. _This data pack has been developed for Villager Coin but does not depend on Villager Coin._
+- **Force Gear From Villagers** ( [CurseForge](https://www.curseforge.com/minecraft/data-packs/villagerunknown-force-gear-from-villagers) | [Modrinth](https://modrinth.com/datapack/villagerunknown-force-gear-from-villagers) ) - Forces players to purchase gear from Villagers by removing recipes for leather, stone, iron, gold, and diamond armors, weapons, and tools. _This data pack has been developed for Villager Coin but does not depend on Villager Coin._
