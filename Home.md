@@ -6,11 +6,11 @@ Villager Coin is a coin currency library that aims to provide the foundation for
 
 I hope this Wiki helps you create the coin economy you want.
 
-
-
 ## Customizing Villager Coin
 
 Villager Coin allows players, and communities, to design their own coin economy. Mod and resource pack developers can easily customize Villager Coin to make the coins look and function however they'd like. Villager Coin provides the core features while allowing users to choose and create the add-on features they want.
+
+Be sure to check out our list of [Villager Coin Add-ons](https://github.com/VillagerUnknown/VillagerCoin/wiki/Official-Villager-Coin-Add-ons)
 
 ### Customizing Your Coin Economy
 
