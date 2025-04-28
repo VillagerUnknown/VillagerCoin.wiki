@@ -5,7 +5,6 @@ _This page is a work in progress._
 With a resource pack you can:
 - Change the names of Villager Coins.
 - Change the texture of Villager Coins.
-- Add coins to loot tables.
 
 Learn how to create resource packs at https://minecraft.wiki/w/Tutorial:Creating_a_resource_pack
 
