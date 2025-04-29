@@ -10,7 +10,7 @@ These options apply to every Villager Coin.
 * maximumCoinStackSize - Maximum amount of coins in a single stack. (Default: 5000; Capped at: 1073741822)
 * enableCraftingMultipleToMaxCount - Allow crafting the maximum count when multiple stacks of coins are placed in the crafting table. (Default: false)
 * enableCoinFlipping - Allow players to flip a single coin for a heads or tails result. (Default: true)
-* enableCoinsSinkingInLiquids - Allow coins to sink, instead of float, in water and lava. (Default: false)
+* coinsSinkInLiquids- Allow coins to sink, instead of float, in water and lava. (Default: false)
 
 ## Effect Coins
 
