@@ -23,7 +23,7 @@ _[Create a Github issue to list your add-on on this page.](https://github.com/Vi
 
 ## Resource Packs
 
-- (_Coming Soon_) **Square Coins for Villager Coin** - Changes core Villager Coins to use a square variant.
+- (_Coming Soon_) **Square Coins for Villager Coin** - Changes official Villager Coin textures to a square variant.
 
 # Unofficial Add-ons
 
