@@ -1,1 +1,1 @@
-**Villager Coin** uses the Fabric API and is available on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/villagerunknown-villagercoin) and [Modrinth](https://modrinth.com/mod/villagerunknown-villagercoin).
+**Villager Coin** is developed using the Fabric API and is available on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/villagerunknown-villagercoin) and [Modrinth](https://modrinth.com/mod/villagerunknown-villagercoin).
