@@ -18,7 +18,12 @@ _[Create a Github issue to list your add-on on this page.](https://github.com/Vi
 
 ## Data Packs
 
+### Structures
+
 - **Underground Coin Cache Structure for Villager Coin** ( [CurseForge](https://curseforge.com/minecraft/data-packs/villagerunknown-villagercoin-underground-coin-cache-structure) | [Modrinth](https://modrinth.com/datapack/villagerunknown-villagercoin-underground-coin-cache-structure) ) - Adds an Underground Coin Cache structure containing Coin Stacks.
+
+### Compatability
+
 - **Villager Coin Loot for Graveyards & Ghosts** ( [CurseForge](https://curseforge.com/minecraft/data-packs/villagerunknown-villagercoin-loot-graveyardsandghosts) | [Modrinth](https://modrinth.com/datapack/villagerunknown-villagercoin-loot-graveyardsandghosts) ) - Adds Villager Coins to the loot tables for VillagerUnknown's Graveyards & Ghosts mod.
 - (_Submitted for Approval_) **Villager Coin Loot for Better Archeology** ( [CurseForge](https://curseforge.com/minecraft/data-packs/villagerunknown-villagercoin-loot-betterarcheology) | [Modrinth](https://modrinth.com/datapack/villagerunknown-villagercoin-loot-betterarcheology) ) - Adds Villager Coins to the loot tables for Pandarix's Better Archeology mod.
 
