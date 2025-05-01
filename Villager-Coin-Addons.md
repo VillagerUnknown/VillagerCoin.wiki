@@ -23,7 +23,7 @@ _[Create a Github issue to list your add-on on this page.](https://github.com/Vi
 
 ## Resource Packs
 
-- (_Submitted for Approval_) **Square Coins for Villager Coin** ( [CurseForge](https://curseforge.com/minecraft/texture-packs/villagerunknown-villagercoin-squarecoins) | [Modrinth](https://modrinth.com/resourcepack/villagerunknown-villagercoin-squarecoins) ) - Changes official Villager Coin textures to a square variant.
+- **Square Coins for Villager Coin** ( [CurseForge](https://curseforge.com/minecraft/texture-packs/villagerunknown-villagercoin-squarecoins) | [Modrinth](https://modrinth.com/resourcepack/villagerunknown-villagercoin-squarecoins) ) - Changes official Villager Coin textures to a square variant.
 
 # Unofficial Add-ons
 
