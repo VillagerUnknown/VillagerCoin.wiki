@@ -7,7 +7,7 @@ _[Create a Github issue to list your add-on on this page.](https://github.com/Vi
 ## Blocks
 
 - **Coin Banks** ( [CurseForge](https://www.curseforge.com/minecraft/mc-mods/villagerunknown-coinbanks) | [Modrinth](https://modrinth.com/mod/villagerunknown-coinbanks) ) - Adds various Coin Banks, like Piggy Banks, to Villager Coin that hold the total value of the coins added.
-- **Coin Stacks** ( [CurseForge](https://legacy.curseforge.com/minecraft/mc-mods/villagerunknown-coinstacks) | [Modrinth](https://modrinth.com/mod/villagerunknown-coinstacks) ) - Adds various Coin Stacks to Villager Coin that allow mapmakers and custom structures to provide stacks of coins for players to collect.
+- **Coin Stacks** ( [CurseForge](https://legacy.curseforge.com/minecraft/mc-mods/villagerunknown-coinstacks) | [Modrinth](https://modrinth.com/mod/villagerunknown-coinstacks) ) - Adds various Coin Stacks that allow players to decorate and mapmakers to provide stacks of coins for players to collect in custom structures and worlds.
 
 ## Coins
 
