@@ -18,12 +18,12 @@ _[Create a Github issue to list your add-on on this page.](https://github.com/Vi
 
 ## Data Packs
 
-- **Underground Coin Cache Structure for Villager Coin** ( [CurseForge](https://legacy.curseforge.com/minecraft/data-packs/villagerunknown-villagercoin-underground-coin-cache-structure) | [Modrinth](https://modrinth.com/datapack/villagerunknown-villagercoin-underground-coin-cache-structure) ) - Adds an Underground Coin Cache structure containing Coin Stacks.
-- **Villager Coins for Graveyards & Ghosts** ( [CurseForge](https://legacy.curseforge.com/minecraft/data-packs/villagerunknown-villagercoin-loot-graveyardsandghosts) | [Modrinth](https://modrinth.com/datapack/villagerunknown-villagercoin-loot-graveyardsandghosts) ) - Adds Villager Coins to the loot tables for VillagerUnknown's Graveyards & Ghosts mod.
+- **Underground Coin Cache Structure for Villager Coin** ( [CurseForge](https://curseforge.com/minecraft/data-packs/villagerunknown-villagercoin-underground-coin-cache-structure) | [Modrinth](https://modrinth.com/datapack/villagerunknown-villagercoin-underground-coin-cache-structure) ) - Adds an Underground Coin Cache structure containing Coin Stacks.
+- **Villager Coins for Graveyards & Ghosts** ( [CurseForge](https://curseforge.com/minecraft/data-packs/villagerunknown-villagercoin-loot-graveyardsandghosts) | [Modrinth](https://modrinth.com/datapack/villagerunknown-villagercoin-loot-graveyardsandghosts) ) - Adds Villager Coins to the loot tables for VillagerUnknown's Graveyards & Ghosts mod.
 
 ## Resource Packs
 
-- (_Coming Soon_) **Square Coins for Villager Coin** - Changes official Villager Coin textures to a square variant.
+- (_Submitted for Approval_) **Square Coins for Villager Coin** ( [CurseForge](https://curseforge.com/minecraft/texture-packs/villagerunknown-villagercoin-squarecoins) | [Modrinth](https://modrinth.com/resourcepack/villagerunknown-villagercoin-squarecoins) ) - Changes official Villager Coin textures to a square variant.
 
 # Unofficial Add-ons
 
