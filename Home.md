@@ -11,3 +11,5 @@ I hope this Wiki helps you create the coin economy you want.
 - [The README contains general information about Villager Coin.](https://github.com/VillagerUnknown/VillagerCoin/blob/main/README.md)
 - [List of Villager Coin Add-ons.](https://github.com/VillagerUnknown/VillagerCoin/wiki/Villager-Coin-Addons)
 - [Customize your coin economy (Enable Emerald and Netherite coins).](https://github.com/VillagerUnknown/VillagerCoin/wiki/Customize-Your-Coin-Economy)
+
+Are you a developer looking for information about creating add-ons for Villager Coin? [Join the Developer Discussions](https://github.com/VillagerUnknown/VillagerCoin/wiki/Villager-Coin-Addons-Developer-Discussions)
