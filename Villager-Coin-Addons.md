@@ -13,7 +13,7 @@ _[Create a Github issue to list your add-on on this page.](https://github.com/Vi
 
 ## Receipts & Ledgers
 
-- (_Submitted for Approval_) **Bookkeeping** ( [CurseForge](https://curseforge.com/minecraft/mc-mods/villagerunknown-bookkeeping) | [Modrinth](https://modrinth.com/mod/villagerunknown-bookkeeping) ) - Adds Receipts and Ledgers, for tracking coin transactions, to Villager Coin.
+- **Bookkeeping** ( [CurseForge](https://curseforge.com/minecraft/mc-mods/villagerunknown-bookkeeping) | [Modrinth](https://modrinth.com/mod/villagerunknown-bookkeeping) ) - Adds Receipts and Ledgers, for tracking coin transactions, to Villager Coin.
 
 ## Blocks
 
