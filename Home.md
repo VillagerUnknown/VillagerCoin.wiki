@@ -8,8 +8,15 @@ Villager Coin is a coin currency library for Minecraft that aims to provide the 
 
 I hope this Wiki helps you create the coin economy you want.
 
+**General**
+
 - [The README contains general information about Villager Coin.](https://github.com/VillagerUnknown/VillagerCoin/blob/main/README.md)
 - [List of Villager Coin Add-ons.](https://github.com/VillagerUnknown/VillagerCoin/wiki/Villager-Coin-Addons)
-- [Customize your coin economy (Enable Emerald and Netherite coins).](https://github.com/VillagerUnknown/VillagerCoin/wiki/Customize-Your-Coin-Economy)
+
+**Customize Your Coin Economy**
+
+- [Enable Emerald and Netherite coins.](https://github.com/VillagerUnknown/VillagerCoin/wiki/Customize-Your-Coin-Economy#including-emerald-and-netherite-coins-in-loot-tables-and-mob-drops)
+
+**Developers**
 
 Are you a developer looking for information about creating add-ons for Villager Coin? [Join the Developer Discussions](https://github.com/VillagerUnknown/VillagerCoin/wiki/Villager-Coin-Addons-Developer-Discussions)
