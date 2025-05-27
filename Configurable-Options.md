@@ -43,6 +43,7 @@ These options are for Collectable coins added by addon mods.
 These options configure loot tables in structure generation.
 
 * addCoinsToStructureLootTables - Adds Coins to Structure loot tables. (Default: true)
+* addCoinsToModdedStructureLootTables  - Adds coins to Structure loot tables from other mods. (Default: true)
 * copperLootTableRolls - Rolls for Copper coins.
 * ironLootTableRolls - Rolls for Iron coins.
 * goldLootTableRolls - Rolls for Gold coins.
@@ -59,6 +60,7 @@ These options configure loot tables in structure generation.
 These options configure drops from mobs.
 
 * addCoinsToMobDrops - Adds Villager Coins to Mob drops. (Default: true)
+* addCoinsToModdedMobDrops - Adds Coins to mob drops for mobs from other mods. (Default: true)
 * enableBreedableMobDrops - Allows coins to drop from mobs with a breeding mechanic. (Default: false)
 * lootingBonusPerLevel - Bonus chance per level of looting coins will drop from mobs. (Default: 0.1)
 * copperDropMinimum - Minimum amount to drop for Copper coins, if the chance is successful.
