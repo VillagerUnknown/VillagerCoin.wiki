@@ -94,3 +94,19 @@ These options configure trade modifications for villagers, wandering traders, an
 * goldForDiamond - Amount of Gold Coins to reward for a single Diamond.
 * goldForEmerald - Amount of Gold Coins to reward for a single Emerald.
 * chanceDiamondBecomesEmeraldTrade - Chance that a Diamond trade becomes an Emerald trade.
+
+## Receipts
+
+* defaultReceiptThankYouMessage - The default footnote on receipts. (Default: Thank you for shopping with us!)
+
+## Coin Banks
+
+These options configure Coin Banks.
+
+* maximumCoinBankCurrencyValue - Maximum currency value that coin banks can hold. (Default: Maximum Integer Value)
+
+## Coin Stacks
+
+These options configure Coin Stacks.
+
+* enableCoinStacksBreakOnCollision  - Allows coin stacks to break when a player collides with them. (Default: false)
