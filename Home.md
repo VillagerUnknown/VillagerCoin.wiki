@@ -19,4 +19,4 @@ I hope this Wiki helps you create the coin economy you want.
 
 **Developers**
 
-Are you a developer looking for information about creating add-ons for Villager Coin? [Explore the Developer Discussions](https://github.com/VillagerUnknown/VillagerCoin/wiki/Villager-Coin-Addons-Developer-Discussions)
+Are you a developer looking for information about creating add-ons for Villager Coin? [Explore the Developer Discussions](https://github.com/VillagerUnknown/VillagerCoin/wiki/Villager-Coin-Addon-Developer-Discussions)
